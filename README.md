@@ -2,12 +2,12 @@
 
 **Numele prenumele:**
 ```
-Bordian Iuri
+Lozinschi Elena
 ```
 
 **Utilizator:**
 ```
-bordian369
+lozinschi369
 ```
 
 **Parola**
@@ -17,17 +17,17 @@ bordian369
 
 **Email:**
 ```
-bordianiurii@outlook.com
+badianamih@outlook.com
 ```
 
 **Nr certificat:**
 ```
-39-26-6445/2750/18.03.2026
+39-26-26012/11993/26.11.2026
 ```
 
 **Data cetatenie:**
 ```
-18/03/2026
+26/11/2026
 ```
 
 **Nr de telefon:**
