@@ -2,12 +2,12 @@
 
 **Numele prenumele:**
 ```
-Lozinschi Elena
+Badia Ana
 ```
 
 **Utilizator:**
 ```
-lozinschi369
+badia369
 ```
 
 **Parola**
@@ -17,20 +17,20 @@ lozinschi369
 
 **Email:**
 ```
-badianamih@outlook.com
+badiaana1@outlook.com
 ```
 
 **Nr certificat:**
 ```
-39-26-26012/11993/26.11.2026
+39-26-9743/4049/28.04.2026
 ```
 
 **Data cetatenie:**
 ```
-26/11/2026
+28/04/2026
 ```
 
 **Nr de telefon:**
 ```
-83-24-1479/395/23.10.2024
+39-26-9743/4049/28.04.2026
 ```
